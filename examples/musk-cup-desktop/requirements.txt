@@ -1,0 +1,5 @@
+Pillow>=10.4,<13
+RapidFuzz>=3.9,<4
+rapidocr==3.10.0
+onnxruntime>=1.20,<2
+opencv-python-headless>=4.8,<5
